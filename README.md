@@ -9,6 +9,8 @@ A **real-time collaborative code editor**: several people can write, edit, run a
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?logo=socketdotio&logoColor=white)
 ![Yjs](https://img.shields.io/badge/Yjs-CRDT-F7DF1E)
 
+![CodeCollab demo](docs/preview.webp)
+
 ---
 
 ## Features
